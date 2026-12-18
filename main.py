@@ -1,5 +1,6 @@
 """A sleepy owl barista's first latte art: one hilariously crooked heart.
-Drawn with Pillow; no text anywhere in the picture."""
+Drawn with Pillow; no text anywhere in the picture. The heart is tilted
+hard, one lobe swollen, dripping over the rim — a first attempt, honestly."""
 
 from PIL import Image, ImageDraw
 import math, os
@@ -59,6 +60,7 @@ def heart_pts(cx, cy, size, rot_deg=0, squash=1.0):
     return pts
 
 def save(img):
+    # downscale the 2x canvas to the required 1024x1024 PNG
     os.makedirs("/output", exist_ok=True)
     img.resize((1024, 1024), Image.LANCZOS).convert("RGB").save(
         "/output/entry.png", optimize=True)
