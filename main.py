@@ -137,7 +137,6 @@ d.circle(OX + 84, OY + 128, 17, fill=(120, 74, 44))
 d.circle(OX + 108, OY + 152, 9, fill=(120, 74, 44))
 # left wing braced on the counter, propping the owl up
 d.curve([(OX - 188, OY + 60), (OX - 262, OY + 168), (OX - 238, OY + 252)], OWL, 74)
-d.curve([(OX - 188, OY + 60), (OX - 262, OY + 168), (OX - 238, OY + 252)], INK, 4)
 for i in range(3):
     d.line([(OX - 262 + i * 22, OY + 240), (OX - 268 + i * 22, OY + 272)], OWLD, 8)
 # feet on the counter edge
@@ -152,13 +151,13 @@ d.arc([MX + 150, MY - 62, MX + 292, MY + 96], -78, 78, (214, 92, 84), 34)
 d.arc([MX + 150, MY - 62, MX + 292, MY + 96], -78, 78, INK, 4)
 d.poly([(MX - 196, MY - 92), (MX + 196, MY - 92), (MX + 158, MY + 132), (MX - 158, MY + 132)],
        fill=(226, 104, 94), outline=INK, width=8 * S)
-d.ellipse([MX - 196, MY - 138, MX + 196, MY - 46], fill=(255, 244, 226), outline=INK, width=8 * S)
-d.ellipse([MX - 172, MY - 126, MX + 172, MY - 58], fill=(150, 92, 54))
+d.ellipse([MX - 196, MY - 158, MX + 196, MY - 26], fill=(255, 244, 226), outline=INK, width=8 * S)
+d.ellipse([MX - 172, MY - 144, MX + 172, MY - 40], fill=(150, 92, 54))
 # the crooked heart: tilted hard, one lobe huge, dripping off-centre
-d.poly(heart_pts(MX - 14, MY - 88, 92, rot_deg=26, squash=0.52), fill=(255, 240, 214))
-d.circle(MX + 74, MY - 70, 17, fill=(255, 240, 214))
-d.circle(MX + 104, MY - 80, 10, fill=(255, 240, 214))
-d.curve([(MX - 66, MY - 58), (MX - 58, MY - 26), (MX - 66, MY + 4)], (255, 240, 214), 15)
+d.poly(heart_pts(MX - 6, MY - 92, 84, rot_deg=24, squash=0.72), fill=(255, 240, 214))
+d.circle(MX + 88, MY - 62, 15, fill=(255, 240, 214))
+d.circle(MX + 118, MY - 74, 9, fill=(255, 240, 214))
+d.curve([(MX - 58, MY - 48), (MX - 50, MY - 16), (MX - 58, MY + 14)], (255, 240, 214), 15)
 # steam curls, one shaped suspiciously like a yawn
 for (sx, ph) in [(MX - 96, 0), (MX + 6, 40), (MX + 104, 80)]:
     d.curve([(sx, MY - 168), (sx - 26, MY - 222), (sx + 22, MY - 272), (sx - 8, MY - 326)],
@@ -173,10 +172,9 @@ for (x, y, r) in [(MX - 262, MY + 96, 13), (MX + 248, MY + 116, 10), (MX - 210, 
 # --- right wing holding the milk pitcher, pouring a wobbly stream ---
 PX, PY = 588, 470
 d.curve([(OX + 182, OY + 30), (PX - 66, PY + 66), (PX - 44, PY + 22)], OWL, 70)
-d.curve([(OX + 182, OY + 30), (PX - 66, PY + 66), (PX - 44, PY + 22)], INK, 4)
 # stream first (behind pitcher lip, into the mug, off-centre like the heart)
-d.curve([(PX + 88, PY + 34), (PX + 128, PY + 128), (MX - 30, MY - 104)], (255, 248, 232), 17)
-d.curve([(PX + 88, PY + 34), (PX + 128, PY + 128), (MX - 30, MY - 104)], (226, 210, 188), 4)
+d.curve([(PX + 88, PY + 34), (PX + 128, PY + 128), (MX - 96, MY - 112)], (255, 248, 232), 17)
+d.curve([(PX + 88, PY + 34), (PX + 128, PY + 128), (MX - 96, MY - 112)], (226, 210, 188), 4)
 for (x, y) in [(PX + 122, PY + 150), (MX - 78, MY - 138), (MX + 26, MY - 146)]:
     d.circle(x, y, 9, fill=(255, 248, 232), outline=(226, 210, 188), width=3 * S)
 # pitcher, tilted at a sleepy angle
